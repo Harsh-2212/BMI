@@ -39,4 +39,4 @@ def calculate_bmi(weight, height):
     return render_template("bmi.html", bmi=round(bmi, 2), bmi_category=bmi_category, weight=weight, height=height)
 
 if __name__ == "__main__":
-    app.run(host=0.0.0.0, port=3000)
+    app.run(host="0.0.0.0", port=3000)
